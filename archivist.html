@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Archivist</title>
+    <meta name="description" content="Bot discord" />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__content">
+        <div class="header__logo-container">
+          <div class="header__logo-img-cont">
+            <img
+              src="./assets/jpeg/moi-logo.jpeg"
+              alt="Mon image"
+              class="header__logo-img"
+            />
+          </div>
+          <span class="header__logo-sub">Jérémy Fossard</span>
+        </div>
+        <div class="header__main">
+          <ul class="header__links">
+            <li class="header__link-wrapper">
+              <a href="./index.html" class="header__link"> Accueil </a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="./index.html#about" class="header__link">À propos </a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="./timeline.html" class="header__link">Timeline </a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="./index.html#projects" class="header__link">
+                Projets
+              </a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="./index.html#contact" class="header__link"> Contact </a>
+            </li>
+          </ul>
+          <div class="header__main-ham-menu-cont">
+            <img
+              src="./assets/svg/ham-menu.svg"
+              alt="hamburger menu"
+              class="header__main-ham-menu"
+            />
+            <img
+              src="./assets/svg/ham-menu-close.svg"
+              alt="hamburger menu close"
+              class="header__main-ham-menu-close d-none"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="header__sm-menu">
+        <div class="header__sm-menu-content">
+          <ul class="header__sm-menu-links">
+            <li class="header__sm-menu-link">
+              <a href="./index.html"> Accueil </a>
+            </li>
+
+            <li class="header__sm-menu-link">
+              <a href="./index.html#about"> À propos </a>
+            </li>
+
+            <li class="header__sm-menu-link">
+              <a href="./timeline.html"> Timeline </a>
+            </li>
+
+            <li class="header__sm-menu-link">
+              <a href="./index.html#projects"> Projets </a>
+            </li>
+
+            <li class="header__sm-menu-link">
+              <a href="./index.html#contact"> Contact </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <section class="project-cs-hero">
+      <div class="project-cs-hero__content">
+        <h1 class="heading-primary">Archivist</h1>
+        <div class="project-cs-hero__info">
+          <p class="text-primary">
+            Un bot interactif visant à personnaliser vos expériences Jeu de Rôle sur discord
+          </p>
+        </div>
+        <div class="project-cs-hero__cta">
+          <a href="https://archivist.ovh/" class="btn btn--bg" target="_blank">Lien vers le projet</a>
+        </div>
+      </div>
+    </section>
+    <section class="project-details">
+      <div class="main-container">
+        <div class="project-details__content">
+          <div class="project-details__showcase-img-cont">
+            <img
+              src="./assets/jpeg/bot.jpeg"
+              alt="Logo d'Archivist"
+              class="project-details__showcase-img"
+            />
+          </div>
+          <div class="project-details__content-main">
+            <div class="project-details__desc">
+              <h3 class="project-details__content-title">Présentation</h3>
+              <p class="project-details__desc-para">
+                Pour un projet personnel, je réalise un bot permettant <b>d'interagir avec le réseau social Discord</b>
+                tout en <b>permettant une accessibilité par navigateur</b>. Pour cela, j'ai été confronté à <b>diverse spécifications et nécessités</b>,
+                comme l'achat d'un <b>serveur physique</b> et d'un <b>nom de domaine</b> ou un <b>analyse des besoins constant</b>. Le projet est réalisé en TypeScript, Javascript et HTML/CSS. Ce projet me
+                permet de concrétiser une idée tout en me familiarisant avec la <b>gestion d'un serveur et de projet</b>.  
+              </p>
+              <h3 class="project-details__content-title">Idée du projet</h3>
+              <p class="project-details__desc-para">
+                Sur discord, il y'a un <b>manque d'outil</b> concernant la documentation de tous les aspects
+                d'un Jeu de Rôle. Généralement, on va faire <b>plusieurs</b> Google Docs, on sépare les règles,
+                les informations de l'univers et les fiches de personnages dans différents 
+                channels qui rendent <b>le serveur difficile à naviguer</b> et ne <b>favorisent en aucun cas l'accessibilité</b>.
+              </p>
+              <p class="project-details__desc-para">
+                Ce projet vise à <b>réunir la documentation</b> en un seul outil : Archivist. Le bot discord permettant
+                un tas de personnalisation de l'expérience JDR, principalement de la documentation, mais aussi une
+                interactivité permettant une gestion de niveau, d'objets, de groupes... En somme, un bot accessible sur discord,
+                mais aussi possédant un dashboard.
+              </p>
+              <h3 class="project-details__content-title">Avancée</h3>
+              <p class="project-details__desc-para">
+                Le projet est dans un <b>état stable</b> et de test. Cependant en paralèle, je le <b>reconstruit dans sa totalité</b> dans des
+                technologies plus récentes et surtout <b>plus utilisées</b> (spring boot, react...) pour mieux respecter le <b>principe de séparation des
+                couches</b> et pour me familiariser avec ces technologies. J'en profite pour complétement remodéliser l'architecture du bot pour que
+                son dashboard soit plus intuitif, plus simple d'utilisation et surtout plus agréable visuellement. 
+                Les fonctionnalités implémentées sont :
+                
+                </br>- Création de personnages joueurs et de personnages non-joueurs
+                </br>- Manipulation des rubriques (des fiches de personnages) par serveur et par fiche.
+                </br>- Gestion des objets, des statistiques de tout type.
+                </br>- Administration (fonctionnalité cassée pour le moment)
+                </br>- Personnalisation des pages d'information (il est possible de créer toute page d'information)
+              </p>
+              <h3 class="project-details__content-title">Pour l'utiliser</h3>
+              <p class="project-details__desc-para">
+                Il vous faut :
+                </br>- Un compte Discord
+                </br>- Un serveur Discord
+                </br>- Le bot Archivist.
+                </br></br>
+                Pour le moment, le bot <b>n'est pas en public afin d'éviter de l'inviter n'importe où</b>. Il faudra m'inviter sur un Serveur
+                et me demander de l'y ajouter.
+
+                Le bot <b>ne récupère aucune information privée</b>, et uniquement ce qui lui permet un bon fonctionnement. 
+                </br>C'est à dire :
+                </br>- La liste de vos serveurs possédant Archivist
+                </br>- Votre rôle sur le serveur (fondateur...)
+                </br>- Votre identifiant d'utilisateur (publique)
+                </br>- Un an de votre vie.
+              </p>
+            </div>
+            <div class="project-details__tools-used">
+              <h3 class="project-details__content-title">Outils utilisés</h3>
+              <div class="skills">
+                <div class="skills__skill">HTML</div>
+                <div class="skills__skill">CSS</div>
+                <div class="skills__skill">JavaScript</div>
+                <div class="skills__skill">TypeScript</div>
+                <div class="skills__skill">GIT</div>
+                <div class="skills__skill">Discord</div>
+                <div class="skills__skill">NodeJS</div>
+                <div class="skills__skill">Serveur</div>
+              </div>
+            </div>
+            <div class="project-details__links">
+              <h3 class="project-details__content-title">See Live</h3>
+              <a
+                href="#"
+                class="btn btn--med btn--theme project-details__links-btn"
+                target="_blank"
+                >Live Link</a
+              >
+              <a
+                href="#"
+                class="btn btn--med btn--theme-inv project-details__links-btn"
+                target="_blank"
+                >Code Link</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="main-footer">
+      <div class="main-container">
+        <div class="main-footer__upper">
+          <div class="main-footer__row main-footer__row-1">
+            <h2 class="heading heading-sm main-footer__heading-sm">
+              <span>Social</span>
+            </h2>
+            <div class="main-footer__social-cont">
+              <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/jérémy-fossard">
+                <img
+                  class="main-footer__icon"
+                  src="./assets/png/linkedin-ico.png"
+                  alt="icon"
+                />
+              </a>
+              <a target="_blank" rel="noreferrer" href="https://github.com/jfossard29">
+                <img
+                  class="main-footer__icon"
+                  src="./assets/png/github-ico.png"
+                  alt="icon"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="main-footer__row main-footer__row-2">
+            <h4 class="heading heading-sm text-lt">Jérémy Fossard</h4>
+            <p class="main-footer__short-desc">
+              Étudiant en master 2 Technologies de l'Information et Ingénierie du Logiciel par Alternance.
+            </p>
+          </div>
+        </div>
+
+        <div class="main-footer__lower">
+          &copy; Copyright 2021. Made by
+          <a rel="noreferrer" target="_blank" href="https://rammaheshwari.com"
+            >Ram Maheshwari</a
+          >
+        </div>
+      </div>
+    </footer>
+    <script src="./index.js"></script>
+  </body>
+</html>

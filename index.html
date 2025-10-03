@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Dopefolio</title>
+    <title>Portfolio</title>
     <meta name="description" content="Portfolio Template for Developer" />
 
     <link rel="stylesheet" href="css/style.css" />
@@ -22,24 +22,27 @@
         <div class="header__logo-container">
           <div class="header__logo-img-cont">
             <img
-              src="./assets/png/john-doe.png"
+              src="./assets/jpeg/moi-logo.jpeg"
               alt="Ram Maheshwari Logo Image"
               class="header__logo-img"
             />
           </div>
-          <span class="header__logo-sub">John Doe</span>
+          <span class="header__logo-sub">Jérémy Fossard</span>
         </div>
         <div class="header__main">
           <ul class="header__links">
             <li class="header__link-wrapper">
-              <a href="./index.html" class="header__link"> Home </a>
+              <a href="./index.html" class="header__link"> Accueil </a>
             </li>
             <li class="header__link-wrapper">
-              <a href="./index.html#about" class="header__link">About </a>
+              <a href="./index.html#about" class="header__link"> À propos</a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="./timeline.html" class="header__link">Timeline </a>
             </li>
             <li class="header__link-wrapper">
               <a href="./index.html#projects" class="header__link">
-                Projects
+                Projets
               </a>
             </li>
             <li class="header__link-wrapper">
@@ -64,15 +67,16 @@
         <div class="header__sm-menu-content">
           <ul class="header__sm-menu-links">
             <li class="header__sm-menu-link">
-              <a href="./index.html"> Home </a>
+              <a href="./index.html"> Accueil </a>
             </li>
-
             <li class="header__sm-menu-link">
-              <a href="./index.html#about"> About </a>
+              <a href="./index.html#about"> À propos </a>
             </li>
-
             <li class="header__sm-menu-link">
-              <a href="./index.html#projects"> Projects </a>
+              <a href="./timeline.html"> Timeline </a>
+            </li>
+            <li class="header__sm-menu-link">
+              <a href="./index.html#projects"> Projets </a>
             </li>
 
             <li class="header__sm-menu-link">
@@ -84,21 +88,24 @@
     </header>
     <section class="home-hero">
       <div class="home-hero__content">
-        <h1 class="heading-primary">Hey, My name is John Doe</h1>
+        <h1 class="heading-primary">Hey, c'est Jérémy</h1>
         <div class="home-hero__info">
           <p class="text-primary">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic facilis
-            tempora explicabo quae quod deserunt eius sapiente solutions for
-            complex problems
+            Ce portofolio met en valeur mon parcours scolaire/professionnel, 
+            mais aussi mes différents projets. Allez jeter un coup d'oeil ! 
           </p>
         </div>
         <div class="home-hero__cta">
-          <a href="./#projects" class="btn btn--bg">Projects</a>
+          <a href="./#projects" class="btn btn--bg">Projets</a>
         </div>
       </div>
       <div class="home-hero__socials">
         <div class="home-hero__social">
-          <a href="#" class="home-hero__social-icon-link">
+          <a 
+            href="https://www.linkedin.com/in/jérémy-fossard" 
+            class="home-hero__social-icon-link"
+            target="_blank"
+          >
             <img
               src="./assets/png/linkedin-ico.png"
               alt="icon"
@@ -107,39 +114,13 @@
           </a>
         </div>
         <div class="home-hero__social">
-          <a href="#" class="home-hero__social-icon-link">
-            <img
-              src="./assets/png/github-ico.png"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-        <div class="home-hero__social">
-          <a href="#" class="home-hero__social-icon-link">
-            <img
-              src="./assets/png/twitter-ico.png"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-        <div class="home-hero__social">
-          <a href="#" class="home-hero__social-icon-link">
-            <img
-              src="./assets/png/yt-ico.png"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-        <div class="home-hero__social">
           <a
-            href="#"
+            href="https://github.com/jfossard29"
             class="home-hero__social-icon-link home-hero__social-icon-link--bd-none"
+            target="_blank"
           >
             <img
-              src="./assets/png/insta-ico.png"
+              src="./assets/png/github-ico.png"
               alt="icon"
               class="home-hero__social-icon"
             />
@@ -153,32 +134,26 @@
     <section id="about" class="about sec-pad">
       <div class="main-container">
         <h2 class="heading heading-sec heading-sec__mb-med">
-          <span class="heading-sec__main">About Me</span>
+          <span class="heading-sec__main">À propos</span>
           <span class="heading-sec__sub">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic facilis
-            tempora explicabo quae quod deserunt eius sapiente
+            Curieux de me connaître ? Voici quelques informations supplémentaires complémentant mon CV.
           </span>
         </h2>
         <div class="about__content">
           <div class="about__content-main">
-            <h3 class="about__content-title">Get to know me!</h3>
+            <h3 class="about__content-title">Moi ?</h3>
             <div class="about__content-details">
               <p class="about__content-details-para">
-                Hey! It's
-                <strong>John Doe</strong>
-                and I'm a <strong> Frontend Web Developer </strong> located in
-                Los Angeles. I've done
-                <strong> remote </strong>
-                projects for agencies, consulted for startups, and collaborated
-                with talented people to create
-                <strong>digital products </strong>
-                for both business and consumer use.
+                Salut ! C'est moi,
+                <strong>Jérémy Fossard, j'ai 25 ans</strong>
+                et je suis axé dans <strong> Développement web et logiciel </strong>. J'ai fais quelques
+                <strong> projets </strong>
+                que cela soit dans le cadre des formations, ou par curiosité, que je vous présente plus en détail ici !
               </p>
               <p class="about__content-details-para">
-                I'm a bit of a digital product junky. Over the years, I've used
-                hundreds of web and mobile apps in different industries and
-                verticals. Feel free to
-                <strong>contact</strong> me here.
+                Ayant commencé mon aventure avec un <b>BTS Services Informatiques aux Organisations</b>, je suis actuellement en <b>master TIIL-A</b>
+                à l'université de <b>Brest</b>. Durant mon master, j'ai eu la chance d'être en stage chez <b>Sopra Steria</b>, qui s'est par la suite
+                transformé en alternance.
               </p>
             </div>
             <a href="./#contact" class="btn btn--med btn--theme dynamicBgClr"
@@ -186,20 +161,97 @@
             >
           </div>
           <div class="about__content-skills">
-            <h3 class="about__content-title">My Skills</h3>
+            <h3 class="about__content-title">Mes compétences</h3>
             <div class="skills">
               <div class="skills__skill">HTML</div>
               <div class="skills__skill">CSS</div>
               <div class="skills__skill">JavaScript</div>
               <div class="skills__skill">React</div>
-              <div class="skills__skill">SASS</div>
+              <div class="skills__skill">Java</div>
+              <div class="skills__skill">Python</div>
+              <div class="skills__skill">C</div>
               <div class="skills__skill">GIT</div>
-              <div class="skills__skill">Shopify</div>
-              <div class="skills__skill">Wordpress</div>
-              <div class="skills__skill">Google ADS</div>
-              <div class="skills__skill">Facebook Ads</div>
-              <div class="skills__skill">Android</div>
-              <div class="skills__skill">IOS</div>
+              <div class="skills__skill">UML</div>
+              <div class="skills__skill">MySQL</div>
+              <div class="skills__skill">NodeJS</div>
+              <div class="skills__skill">PHP</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="formations" class="projects sec-pad">
+      <div class="main-container">
+        <div class="projects__content">
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img
+                src="./assets/jpeg/soprasteria.jpeg"
+                alt="Logo SopraSteria"
+                class="projects__row-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">Sopra Steria <i><p class="projects__row-content-desc">(31 mars 2025 - <a style="color:green">maintenant</a>)</p></i></h3>
+              <p class="projects__row-content-desc">
+                J'ai effectué un <b>stage</b> de 5 mois chez <b>Sopra Steria</b> qui s'est transformé en alternance, au sein de la <b>Tierce Maintenance Applicative</b> pour <b>Arkea (Suravenir)</b>. 
+                Notre rôle consistait à analyser les erreurs logicielles d'un <b>vaste projet</b> et à proposer des solutions temporaires ou définitives aux problèmes souvent bloquants.
+                J'y ai découvert <b>l'importance du travail d'équipe et de la communication</b>, 
+                indispensables dans un environnement aussi vaste et exigeant que le secteur bancaire et assurantiel. 
+                L'autonomie est possible, mais <b>l'échange constant avec les collègues expérimentés</b> reste la clé pour progresser et comprendre 
+                l'architecture complexe du projet.
+                J'ai ainsi mobilisé des <b>compétences techniques</b> (analyse de programmes, étude des flux et échanges inter-applicatifs)
+                mais aussi des <b>compétences transverses</b> comme la collaboration entre équipes et la compréhension des différents acteurs du projet.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="projects__content">
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img
+                src="./assets/png/simicar-logo.png"
+                alt="Logo simicar"
+                class="projects__row-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">Simicar <i><p class="projects__row-content-desc">(Été 2023)</p></i></h3>
+              <p class="projects__row-content-desc">
+                J'ai passé une nouvelle fois 2 mois en stage au sein de <b>Simicar</b>. 
+                Cette fois-ci, je devais déboguer l'environnement Dolibarr sous une nouvelle version de <b>PHP</b> durant 1 mois. 
+                Ensuite, réaliser un autre module personnalisé pour un client qui était sur de la gestion de produits et services 
+                pour les interventions.
+                J'ai <b>ratissé le progiciel</b>, <b>réparant et documentant les erreurs trouvées</b> afin de le rendre fonctionnel. 
+                Un travail long et assidu demandant de remonter le programme pour trouver une solution adaptée à chaque erreur. 
+                L'autre mission, ressemblait à mon ancien stage dans l'entreprise. 
+                J'ai pu cette fois-ci montrer le prototype de mon travail avec le <b>client</b> et discuter de potentielles améliorations.     
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="projects__content">
+          <div class="projects__row">
+            <div class="projects__row-img-cont">
+              <img
+                src="./assets/png/simicar-logo.png"
+                alt="Logo simicar"
+                class="projects__row-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="projects__row-content">
+              <h3 class="projects__row-content-title">Simicar <i><p class="projects__row-content-desc">(Hiver 2019)</p></i></h3>
+              <p class="projects__row-content-desc">
+                J'ai passé 2 mois en stage au sein de l'entreprise <b>Simicar à Saint-Renan</b>, une PME de services informatiques. 
+                Mon objectif était de <b>développer un module de signature</b> pour leur progiciel libre, 
+                afin que leur client puisse faire passer des signatures depuis leur tablette.
+                Dans mes débuts dans le milieu de l'informatique, j'ai dû assidûment comprendre le progiciel <b>Dolibarr</b>, 
+                afin d'y développer un module conforme à son architecture mais aussi apprendre le langage <b>Javascript</b> et 
+                réaliser une <b>documentation utilisateur et technique</b>. J'ai pu livrer un prototype, qui à ensuite été finalisé.
+              </p>
             </div>
           </div>
         </div>
@@ -208,10 +260,9 @@
     <section id="projects" class="projects sec-pad">
       <div class="main-container">
         <h2 class="heading heading-sec heading-sec__mb-bg">
-          <span class="heading-sec__main">Projects</span>
+          <span class="heading-sec__main">Projets</span>
           <span class="heading-sec__sub">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic facilis
-            tempora explicabo quae quod deserunt eius sapiente
+            Je vous ai déjà dit que je vous présenterais mes projets plus en détail non ? Bon bah voilà.
           </span>
         </h2>
 
@@ -219,72 +270,22 @@
           <div class="projects__row">
             <div class="projects__row-img-cont">
               <img
-                src="./assets/jpeg/project-mockup-example.jpeg"
-                alt="Software Screenshot"
+                src="./assets/jpeg/bot.jpeg"
+                alt="Archivist logo"
                 class="projects__row-img"
                 loading="lazy"
               />
             </div>
             <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Project 1</h3>
+              <h3 class="projects__row-content-title">Archivist <i><p class="projects__row-content-desc">(Hiver 2024 - <a style="color:green">maintenant</a>)</p></i></h3>
               <p class="projects__row-content-desc">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic
-                facilis tempora, explicabo quae quod deserunt eius sapiente
-                praesentium.
+                Un bot visant à personnaliser une expérience Jeu de Rôle sur discord
               </p>
               <a
-                href="./project-1.html"
+                href="./archivist.html"
                 class="btn btn--med btn--theme dynamicBgClr"
                 target="_blank"
-                >Case Study</a
-              >
-            </div>
-          </div>
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img
-                src="./assets/jpeg/project-mockup-example.jpeg"
-                alt="Software Screenshot"
-                class="projects__row-img"
-                loading="lazy"
-              />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Project 2</h3>
-              <p class="projects__row-content-desc">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic
-                facilis tempora, explicabo quae quod deserunt eius sapiente
-                praesentium.
-              </p>
-              <a
-                href="./project-2.html"
-                class="btn btn--med btn--theme dynamicBgClr"
-                target="_blank"
-                >Case Study</a
-              >
-            </div>
-          </div>
-          <div class="projects__row">
-            <div class="projects__row-img-cont">
-              <img
-                src="./assets/jpeg/project-mockup-example.jpeg"
-                alt="Software Screenshot"
-                class="projects__row-img"
-                loading="lazy"
-              />
-            </div>
-            <div class="projects__row-content">
-              <h3 class="projects__row-content-title">Project 3</h3>
-              <p class="projects__row-content-desc">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic
-                facilis tempora, explicabo quae quod deserunt eius sapiente
-                praesentium.
-              </p>
-              <a
-                href="./project-3.html"
-                class="btn btn--med btn--theme dynamicBgClr"
-                target="_blank"
-                >Case Study</a
+                >Lire</a
               >
             </div>
           </div>
@@ -294,19 +295,18 @@
     <section id="contact" class="contact sec-pad dynamicBg">
       <div class="main-container">
         <h2 class="heading heading-sec heading-sec__mb-med">
-          <span class="heading-sec__main heading-sec__main--lt">Contact</span>
+          <span class="heading-sec__main heading-sec__main--lt">Me contacter</span>
           <span class="heading-sec__sub heading-sec__sub--lt">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic facilis
-            tempora explicabo quae quod deserunt eius sapiente
+            Afin de répondre à vos questions ou à une offre d'emploi, vous pouvez me contacter par ce biais.
           </span>
         </h2>
         <div class="contact__form-container">
           <form action="#" class="contact__form">
             <div class="contact__form-field">
-              <label class="contact__form-label" for="name">Name</label>
+              <label class="contact__form-label" for="name">Nom</label>
               <input
                 required
-                placeholder="Enter Your Name"
+                placeholder="Entrez votre nom"
                 type="text"
                 class="contact__form-input"
                 name="name"
@@ -317,7 +317,7 @@
               <label class="contact__form-label" for="email">Email</label>
               <input
                 required
-                placeholder="Enter Your Email"
+                placeholder="Entrez votre Email"
                 type="text"
                 class="contact__form-input"
                 name="email"
@@ -331,13 +331,13 @@
                 cols="30"
                 rows="10"
                 class="contact__form-input"
-                placeholder="Enter Your Message"
+                placeholder="Entrez votre message"
                 name="message"
                 id="message"
               ></textarea>
             </div>
             <button type="submit" class="btn btn--theme contact__btn">
-              Submit
+              Envoyer
             </button>
           </form>
         </div>
@@ -351,53 +351,31 @@
               <span>Social</span>
             </h2>
             <div class="main-footer__social-cont">
-              <a target="_blank" rel="noreferrer" href="#">
+              <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/jérémy-fossard">
                 <img
                   class="main-footer__icon"
                   src="./assets/png/linkedin-ico.png"
                   alt="icon"
                 />
               </a>
-              <a target="_blank" rel="noreferrer" href="#">
+              <a target="_blank" rel="noreferrer" href="https://github.com/jfossard29">
                 <img
                   class="main-footer__icon"
                   src="./assets/png/github-ico.png"
                   alt="icon"
                 />
               </a>
-              <a target="_blank" rel="noreferrer" href="#">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/twitter-ico.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="#">
-                <img
-                  class="main-footer__icon"
-                  src="./assets/png/yt-ico.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="#">
-                <img
-                  class="main-footer__icon main-footer__icon--mr-none"
-                  src="./assets/png/insta-ico.png"
-                  alt="icon"
-                />
-              </a>
             </div>
           </div>
           <div class="main-footer__row main-footer__row-2">
-            <h4 class="heading heading-sm text-lt">John Doe</h4>
+            <h4 class="heading heading-sm text-lt">Jérémy Fossard</h4>
             <p class="main-footer__short-desc">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit facilis
-              tempora explicabo quae quod deserunt
+              Étudiant en master 2 Technologies de l'Information et Ingénierie du Logiciel par Alternance.
             </p>
           </div>
         </div>
 
-        <!-- If you give me some credit or shoutout here by linking to my website, then it will be a big thing for me and will help me a lot :) -->
+        <!-- Créateur originel de ce template -->
         <div class="main-footer__lower">
           &copy; Copyright 2021. Made by
           <a rel="noreferrer" target="_blank" href="https://rammaheshwari.com"
